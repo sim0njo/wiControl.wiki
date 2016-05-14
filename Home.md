@@ -25,3 +25,9 @@ using resistors in a voltage divider network. More on that later.
   - board layout 1.90" x 1.90"
   - gerber files for SeeedStudio
 
+- wiControl-4I4O-ed02.scad: housing/mounting bracket design file for OpenScad
+  - generate STL file in OpenScad (press F6 + save STL)
+  - convert STL file to gcode file in Cura or other application
+  - print gcode file on 3D printer
+
+
